@@ -1,0 +1,4 @@
+After making any change in the ewdVistAFmView.m routine, please make sure to run the unit test routine. Unit testing required M-Unit be installed on the server. Use the following command under GTM/YottaDB console to run the unit test
+```
+D ^ewdVistAFmViewTest
+```
